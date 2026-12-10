@@ -1,0 +1,6 @@
+out/
+node_modules/
+*.tar.gz
+.freebuff/
+# local capture workspace (dev screenshots, not the hand-in images)
+shots/

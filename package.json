@@ -1,0 +1,22 @@
+{
+  "name": "forgefire",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "FORGEFIRE - Volcano Forge Pinball. Static game plus the make.fun hand-in program.",
+  "license": "MIT",
+  "scripts": {
+    "build": "node --input-type=module -e \"process.env.MAKEFUN_OUTPUT_DIR = process.env.MAKEFUN_OUTPUT_DIR ?? 'out'; await import('./main.ts')\"",
+    "lint": "eslint game",
+    "typecheck": "tsc -p tsconfig.json",
+    "serve": "node serve.ts",
+    "dossier": "node main.ts"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^26.6.12",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0",
+    "typescript": "^7.0.2"
+  }
+}
